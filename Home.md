@@ -12,7 +12,7 @@ We also have two important qualities in mind:
 
 ### More Information
 
-This Wiki will be the most comprehensive source of internal design and user documentation. I will be adding all of those soon and we will try hard to keep the pages up to date as much as possible. 
+**This Wiki** will be the most **comprehensive** source of internal **design** and user **documentation**. I will be adding all of those soon and we will try hard to keep the pages **up to date** as much as possible. 
 
 ### How to Get Involved?
 
