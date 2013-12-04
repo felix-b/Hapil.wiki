@@ -1,6 +1,6 @@
 ### Welcome to Happil Wiki
 
-In this project we aim to create a wrapper library around .NET Reflection.Emit API. The library should precisely fit two use cases of run-time type generation, which we have in mind:
+In this project we aim to create a **wrapper library** around .NET **Reflection.Emit** API. The library should precisely fit two use cases of run-time type generation, which we have in mind:
 
 * **Implementation**: Given a compiled interface or an abstract class, generate its fully functional implementation at run-time.
 * **Interception**: Decorate objects at run-time for the handling of cross-cutting concerns.
@@ -16,11 +16,11 @@ We also have two important qualities in mind:
 
 ### How to Get Involved?
 
-If you like the idea of taking part in this project, please request membership in the mailing list (listed below), or just send a pull request.
+If you like the idea of taking part in this project, please **request membership** in the mailing list (listed below), or just send a **pull request**.
 
 ### More places to visit
 
-The **Mailing List** is where most of the communication takes place: https://groups.google.com/forum/?hl=en#!forum/happil-project
+The **Mailing List** is where most of the **communication** takes place: https://groups.google.com/forum/?hl=en#!forum/happil-project
 
 Happil project **website**: http://felix-b.github.io/Happil
 
