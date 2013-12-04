@@ -20,7 +20,7 @@ If you like the idea of taking part in this project, please request membership i
 
 ### More places to visit
 
-The **Mailing List** (based on **Google Groups**). This is where most of the communication takes place. It can be found here: https://groups.google.com/forum/?hl=en#!forum/happil-project
+The **Mailing List** is where most of the communication takes place: https://groups.google.com/forum/?hl=en#!forum/happil-project
 
 Happil project **website**: http://felix-b.github.io/Happil
 
