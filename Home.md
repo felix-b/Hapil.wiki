@@ -14,7 +14,7 @@ The project is in its **very beginning** stage. We crunched some **demos** of ho
 
 ### Development
 
-The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with **NUnit** and **Moq**. For milestones and branches see [Roadmap](https://github.com/felix-b/Happil.wiki.git).
+The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with **NUnit** and **Moq**. For milestones and branches see [Roadmap](https://github.com/felix-b/Happil/wiki/Roadmap).
 
 ### More Information
 
