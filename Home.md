@@ -1,6 +1,4 @@
-### Welcome to Happil Wiki!
-
-**Happil** is a Reflection.Emit wrapper for dynamic implementation of interfaces and abstract classes, which just works and keeps its users happy.
+### Welcome to Happil Wiki
 
 In this project we aim to create a wrapper library around .NET Reflection.Emit API. The library should precisely fit two use cases of run-time type generation, which we have in mind:
 
@@ -14,10 +12,6 @@ We also have two important qualities in mind:
 
 ### More places to visit
 
-Our **website** address is: http://felix-b.github.io/Happil
+Happil **website**: http://felix-b.github.io/Happil
 
-Our **mailing list** is here: https://groups.google.com/forum/?hl=en#!forum/happil-project
-
-**Documentation Wiki** can be found here: https://github.com/felix-b/Happil/wiki
-
-**Issue tracker** on GitHub is here: https://github.com/felix-b/Happil/issues
+**Mailing List**: https://groups.google.com/forum/?hl=en#!forum/happil-project
