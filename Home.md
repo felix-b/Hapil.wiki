@@ -10,11 +10,11 @@ We also have two important qualities in mind:
 
 ### License
 
-The library is available under the **MIT License**.
+The library is available under the [**MIT License**](https://github.com/felix-b/Happil/blob/master/LICENSE).
 
 ### Development
 
-The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with **NUnit** and **Moq**. 
+The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with [**NUnit**](http://www.nunit.org/) and [**Moq**](https://code.google.com/p/moq/). 
 
 We like to use **ReSharper** for among other useful bits, it automatically applies our [**Coding Conventions**](https://github.com/felix-b/Happil/wiki/Coding-Conventions). 
 
