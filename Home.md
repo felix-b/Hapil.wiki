@@ -1,5 +1,3 @@
-### Welcome
-
 Happil is a **wrapper library** around .NET **Reflection.Emit**. It fits precisely two use cases of run-time type generation, which we have in mind:
 
 * **Implementation**: Given a compiled interface or an abstract class, generate its fully functional implementation at run-time.
@@ -16,7 +14,7 @@ The project is in its **very beginning** stage. We crunched some **demos** of ho
 
 ### Development
 
-The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with **NUnit** and **Moq**. For milestones and branches see Milestones.
+The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with **NUnit** and **Moq**. For milestones and branches see [Roadmap](https://github.com/felix-b/Happil.wiki.git).
 
 ### More Information
 
