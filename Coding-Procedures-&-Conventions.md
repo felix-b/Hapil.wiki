@@ -1,1 +1,0 @@
-This page will contain description of development procedures and coding conventions.
