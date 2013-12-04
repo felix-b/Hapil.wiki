@@ -8,17 +8,27 @@ We also have two important qualities in mind:
 * Being **easy**: provide happy path for the two use cases; make it hard to create an invalid program.
 * Being **lightweight**: generated programs should contain no inherent overhead (CPU/memory), even in large applications, that have thousands of interfaces to implement or intercept.
 
-### Where are we now
+### License
 
-The project is in its **very beginning** stage. We crunched some **demos** of how the library will be used, and we are **implementing** a first **few bits** of it.
+The library is available under the **MIT License**.
 
 ### Development
 
-The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with **NUnit** and **Moq**. For milestones and branches see [Roadmap](https://github.com/felix-b/Happil/wiki/Roadmap).
+The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with **NUnit** and **Moq**. 
 
-### More Information
+We like to use **ReSharper** for among other useful bits, it automatically applies our [**Coding Conventions**](https://github.com/felix-b/Happil/wiki/Coding-Conventions). 
 
-This **Wiki** is the most **comprehensive** source of internal **design** and user **documentation**. I will be adding more of those soon and I'll try hard to keep everything **up to date** as much as possible. 
+We also like to use **dotCover** as the test coverage tool.
+
+### Where are we now
+
+The project is in its **very beginning** stage. We crunched some **demos** of how the library will be used. We are currently **implementing** a first **few bits** of it, towards the first milestone.
+
+Milestones and branches are explained in the [**Roadmap**](https://github.com/felix-b/Happil/wiki/Roadmap) page.
+
+### Where to find information
+
+This **Wiki** is the most **comprehensive** source of internal [**Design**](https://github.com/felix-b/Happil/wiki/Design) and user **documentation**. I will be adding more of those soon and I'll try hard to keep everything **up to date** as much as possible. 
 
 ### How to Get Involved?
 
