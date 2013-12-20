@@ -8,7 +8,7 @@ We avoid defining many milestone targets up front.
 
 ### Milestones and Targets
 
-* **Arseinc** [**current**]: let users dynamically implement interfaces that solely consist of void methods with no parameters; including concrete object factory and factory methods. Develop a small demo,
+* **Arseinc** [**current**]: let users dynamically implement interfaces that consist solely of void methods with no parameters; instantiate generated classes through delegates to factory methods, avoiding Reflection; for the demo, let implemented methods print their name to the console.  
 
 * Bismuth [future]
 
