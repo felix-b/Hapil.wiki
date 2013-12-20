@@ -10,6 +10,6 @@ We avoid defining many milestone targets up front.
 
 * **Arseinc** [**current**]: let users dynamically implement interfaces that consist solely of void methods with no parameters; instantiate generated classes through delegates to factory methods, avoiding Reflection; for the demo, let implemented methods print their name to the console.  
 
-* Bismuth [future]
+* Bismuth [future]: finalize API and internal design based on what was learned in milestone Arsenic.
 
 * Cesium [future]
