@@ -1,4 +1,4 @@
-Happil is a **wrapper library** around .NET **Reflection.Emit**. It fits precisely two use cases of run-time type generation, which we have in mind:
+Happil is a **wrapper library** around .NET **Reflection.Emit**. It fits two use cases of run-time type generation, which we have in mind:
 
 * **Implementation**: Given a compiled interface or an abstract class, generate its fully functional implementation at run-time.
 * **Interception**: Decorate objects at run-time for the handling of cross-cutting concerns.
@@ -20,11 +20,13 @@ We like to use **ReSharper** for among other useful bits, it automatically appli
 
 We also like to use **dotCover** as the test coverage tool.
 
-### Where are we now
+### Where are we in the process
 
-The project is in its **very beginning** stage. We crunched some **demos** of how the library will be used. We are currently **implementing** a first **few bits** of it, towards the first milestone.
+The project is in its **beginning** stage. We crunched some **demos** of how the library will be used. We **implemented** a first **few bits** of the library, which was the **first milestone** named **Arsenic**. 
 
-Milestones and branches are explained in the [**Roadmap**](https://github.com/felix-b/Happil/wiki/Roadmap) page.
+Towards the second milestone named **Bismuth**, we are **finalizing** the **API** and the internal **design** to continue with, based on what we've learned by now.
+
+Milestones and branches are fully explained in the [**Roadmap**](https://github.com/felix-b/Happil/wiki/Roadmap) page.
 
 ### Where to find information
 
