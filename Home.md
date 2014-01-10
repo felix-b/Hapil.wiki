@@ -1,6 +1,6 @@
 Happil is a **wrapper library** around .NET **Reflection.Emit** API. 
 
-The goal of the library is to distill the real use cases of run-time type generation, and for those, provide the Super-Duper-Happy-Path (I borrow this metaphor from [**NancyFX**](http://nancyfx.org/)).
+The goal of the library is to distill the real use cases of run-time type generation, and for those, provide **Super-Duper-Happy-Path** (I borrow this metaphor from [**NancyFX**](http://nancyfx.org/)).
 
 The library focuses on the following two use cases:
 
