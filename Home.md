@@ -1,15 +1,15 @@
 Happil is a **wrapper library** around .NET **Reflection.Emit** API. 
 
-The goal of the library is to distill the real use cases of run-time type generation, and for those, provide **Super-Duper-Happy-Path** (I borrow this metaphor from [**NancyFX**](http://nancyfx.org/)).
+The goal of the library is to distill the **real use cases** of run-time type generation, and for those, provide **super-duper-happy-path** (I borrow this metaphor from [**NancyFX**](http://nancyfx.org/)).
 
-The library focuses on the following two use cases:
+Two use cases were distilled for the library to focus on:
 
-* **Implementation**: Given a compiled interface or an abstract class, generate its fully functional implementation at run-time.
+* **Implementation**: Given a compiled interface or an abstract class, generate its fully functional implementation at run-time. 
 * **Interception**: Decorate objects at run-time for the handling of cross-cutting concerns.
 
-We also have two **important qualities** in mind:
+There are more **important qualities** the library must provide:
 
-* Being **easy**: provide easy-to-follow happy path; make it hard to create an invalid program.
+* Being **easy**: provide easy-to-follow happy path; make it hard to create an invalid program. (in other words, **super-duper-happy-path**).
 * Being **lightweight**: generated programs should contain no inherent overhead (CPU/memory), even in large applications, that have thousands of interfaces to implement or intercept.
 
 ### License
