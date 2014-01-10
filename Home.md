@@ -1,4 +1,8 @@
-Happil is a **wrapper library** around .NET **Reflection.Emit**. It covers two use cases of run-time type generation:
+Happil is a **wrapper library** around .NET **Reflection.Emit** API. 
+
+The goal of the library is to distill the real use cases of run-time type generation, and for those, provide the Super-Duper-Happy-Path (I borrow this metaphor from [**NancyFX**](http://nancyfx.org/)).
+
+The library focuses on the following two use cases:
 
 * **Implementation**: Given a compiled interface or an abstract class, generate its fully functional implementation at run-time.
 * **Interception**: Decorate objects at run-time for the handling of cross-cutting concerns.
@@ -12,21 +16,19 @@ We also have two **important qualities** in mind:
 
 The library is available under the [**MIT License**](https://github.com/felix-b/Happil/blob/master/LICENSE).
 
-### Development
+### Platform, Methodology, and Tools
 
-The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. We do it test-driven with [**NUnit**](http://www.nunit.org/) and [**Moq**](https://code.google.com/p/moq/). 
+The library is developed in **C#**  on **.NET Framework 4.0** and **Visual Studio 2012**. 
 
-We like to use **ReSharper** for among other useful bits, it automatically applies our [**Coding Conventions**](https://github.com/felix-b/Happil/wiki/Coding-Conventions). 
+The library goes TDD way. TDD is inseparable part of the development, and it is supported by [**NUnit**](http://www.nunit.org/) and [**Moq**](https://code.google.com/p/moq/) unit-testing tools. 
 
-We also like to use **dotCover** as the test coverage tool.
+**ReSharper** is helping by automatically applying the [**Coding Conventions**](https://github.com/felix-b/Happil/wiki/Coding-Conventions). **dotCover** is used as the unit test coverage tool.
+
+The development is boxed by incremental milestones. The milestones are named A to Z in alphabetical order, each assigned a name of chemical element. Milestones and branches are fully explained in the [**Roadmap**](https://github.com/felix-b/Happil/wiki/Roadmap) page.
 
 ### Where we are in the process
 
-The project is in its **beginning** stage. We crunched some tests to figure out how the library will be used. We have reached **the first milestone**, which contains end-to-end happy path, and allows implementation of interfaces that consist of void methods with no parameters. 
-
-Towards the second milestone, we are **finalizing** the **API** and the internal **design**, based on what we've learned by now.
-
-Milestones and branches are fully explained in the [**Roadmap**](https://github.com/felix-b/Happil/wiki/Roadmap) page.
+The project has finished its incubation stage, and there is a clear way to go. Some of the fundamental functions are still not implemented, but their design and usage scenarios are well defined by the existing code and tests.
 
 ### Where to find information
 
