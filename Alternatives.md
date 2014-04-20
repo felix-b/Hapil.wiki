@@ -6,8 +6,8 @@ Here **Happil** is compared to other similar libraries which I had a chance to u
 * LinFu.DynamicProxy (TBD)
 * NAspect (TBD)
 * impromptu-interface (TBD)
-* RunSharp
-* FluentIL
+* [RunSharp](#runsharp)
+* [FluentIL](#fluentil)
 
 #### [Castle DynamicProxy](http://www.castleproject.org/projects/dynamicproxy)
 
