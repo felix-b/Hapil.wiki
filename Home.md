@@ -16,7 +16,7 @@ The project has finished its incubation stage, the internal design is stabilized
 
 The status per major features listed in the [**introduction**](http://github.com/felix-b/Happil) is as follows:
 
-* **Convention over Implementation** - this is the core CoI engine of the library and it works.
+* **Convention over Implementation** - this is the core CoI engine of the library and it works. Although the concept of Convention was only realized recently by me, so the API currently lacks the "convention flavor". Current milestone focuses on adding conventions on top of the core CoI engine.
 * **Aspect-Oriented Programming** - works.
 * **Traits** (Subject-Oriented Programming) - not yet implemented.
 * **Duck Typing** - not yet implemented.
