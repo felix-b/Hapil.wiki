@@ -29,9 +29,22 @@ An awesome library which provides an elegant, simple, and yet powerful way of de
 
 ##### Overview
 
+A high quality solution which allows implementation and proxying of CLR types at runtime. The key points of TypePipe are that code generators are participants in a pipeline, and that Reflection.Emit is only a special case of back-end emitter. 
+
+The feature set of TypePipe is similar to that of Happil. The main differences are listed below.
+
 ##### Advantages over Happil
 
+* **Abstract Back-End**: the back-end emitter can be replaced with a non-Reflection.Emit-based implementation.
+* **Closures**: closures for lambda expressions and anonymous delegates are created automatically; though Happil offers author-friendly API for lambda expressions and anonymous delegates, the authors still have to implement closures manually.
+
 ##### Disadvantages compared to Happil
+
+* **Codebase is Large**: maybe that's for reason and maybe not - TypePipe's codebase is way larger (=complex) than Happil's one. This is after excluding the code of the dependencies (like re-motion core and re-mix), and after taking into account that Happil still has no Traits and Duck Typing implementations. 
+* **Code Model is Not Type-Safe**: the elements of the code model are non-typed, and thus, TypePipe's API does not provide compiler-verifiable type safety of generated code - as opposed to Happil. With Happil, the compiler verifies type safety of the generated code through the generator code.
+* **Code Model is Not Refactor-Safe**: with TypePipe, members of inherited types are identified by a string name. Such approach means that the names of types and members referred by generators, are not verifiable by the compiler. In addition, member names are not automatically maintained during refactoring. Also, the IntelliSense assistance to the authors is very limited. With Happil, members are identified through expressions, which allows the compiler to verify code generators. This also allows Visual Studio or ReSharper to correctly maintain member names during refactoring.
+* **API is Not Friendly**: TypePipe's API resembles that of Reflection.Emit and LINQ expressions. Such API is low-level and hard to use. In contrast, Happil provides a high-level, which allows structuring code generators in a way similar to a regular C# program. Programming against Happil's API is more fun.
+* **Object Instantiation is Reflectin-Based**: though generated dynamic types are statically bound, their instantiation is done using Reflection (Activator.CreateInstance). This can become a performance killer in certain circumstances. At the contrary, Happil generates a factory method for every constructor of generated types, and keeps a delegate to that method. Object instantiation in Happil, therefore, is just a call to a delegate.
 
 #### [**RunSharp**](https://code.google.com/p/runsharp) 
 
