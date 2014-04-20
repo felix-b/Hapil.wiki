@@ -6,7 +6,7 @@ The milestones are named after **chemical elements** in alphabetic order, and th
 
 We avoid defining many milestone targets up front.
 
-### Milestones and Targets
+### Milestones and targets
 
 * **A** rseinc _[closed]_: Implement a simple path in the CoI engine: interfaces that consist solely of void methods with no parameters.
 
@@ -17,3 +17,5 @@ We avoid defining many milestone targets up front.
 * **D** ubnium _[closed]_: Implement AOP support; this milestone included refactoring of the internal design.
 
 * **Europium** [**Current**]: **Elaborate the concept of Conventions on top of the core CoI engine.**
+
+* **F** ermium _[future]_: Implement Duck Typing, which will probably be a base for implementation of Traits.
