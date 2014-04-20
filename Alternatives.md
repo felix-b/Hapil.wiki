@@ -1,20 +1,28 @@
-Here we compare **Happil** to other similar libraries which we had a chance to use.
+Here **Happil** is compared to other similar libraries which I had a chance to use or review:
 
-### Reminder
+* [Castle DynamicProxy](#castle-dynamicproxy)
+* RunSharp
+* FluentIL
+* TypePipe
+* NAspect
+* impromptu-interface
+* LinFu.DynamicProxy
 
-Use cases we wish to cover:
+#### [Castle DynamicProxy](http://www.castleproject.org/projects/dynamicproxy)
 
-* **Implementation**: Given a compiled interface or an abstract class, generate its fully functional implementation at run-time.
-* **Interception**: Decorate objects at run-time for the handling of cross-cutting concerns.
+##### Overview
 
-Qualities we wish to have:
+An awesome library which provides an elegant, simple, and yet powerful way of decorating objects at runtime. 
 
-* Being **easy**: provide happy path for the two use cases; make it hard to create an invalid program.
-* Being **lightweight**: generated programs should contain no inherent overhead (CPU/memory), even in large applications, that have thousands of interfaces to implement or intercept.
+##### Advantages over Happil
 
-### Comparison
+* Provides built-in integration with Windsor IoC Container
 
-* [**Castle DynamicProxy**](http://www.castleproject.org/projects/dynamicproxy) is an awesome library which provides an elegant, simple, and yet powerful way of decorating objects at runtime. Unfortunately, it is only good for the interception use case; implementing interfaces from scratch is not its home ground. Another concern is that it generates an invocation class for each member of each decorated type. In a large application, this can lead to generating tens of thousands of types - which is not really that lightweight.
+##### Disadvantages compared to Happil
+
+* Convention over Implementation is not the home ground of Castle DynamicProxy. It is not for that. It can be stretched to something close to CoI, but the result is neither convenient nor performance-efficient.
+* AOP interception works by generating a proxy, which connects number of statically compiled interceptor classes (which means, regular classes written in C# for example). This approach leaves no choice but to use  the Invocation Object pattern. This pattern introduces performance overhead, which may become unacceptable in throughput-intensive applications that heavily rely on AOP.
+* As a mitigation to performance overhead of Invocation Object, the library generates a new invocation class for each decorated member of each decorated component. This ends up in very large number of dynamically generated types (simple example, 1000 types will be generated for 50 components having 20 members).
 
 * [**RunSharp**](https://code.google.com/p/runsharp) is another great tool which allows creation of arbitrary dynamic types and code at run-time. It allows too much freedom though, which in the bottom line, makes it harder to implement either of our two use cases. With RunSharp, we feel it is too easy to make a mistake and generate an incorrect program. This library also has stability issues, from our experience, and it also looks like it is not longer maintained.
 
