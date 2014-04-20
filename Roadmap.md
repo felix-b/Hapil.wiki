@@ -8,8 +8,12 @@ We avoid defining many milestone targets up front.
 
 ### Milestones and Targets
 
-* Arseinc _[closed]_: Let users dynamically implement interfaces that consist solely of void methods with no parameters; instantiate generated classes through delegates to factory methods, avoiding Reflection; for the demo, let implemented methods print their name to the console.  
+* **A** rseinc _[closed]_: Implement a simple path in the CoI engine: interfaces that consist solely of void methods with no parameters.
 
-* **Bismuth [current]**: Finalize API and internal design based on what was learned in milestone Arsenic.
+* **B** ismuth _[cloded]_: Finalize API and internal design based on what was learned in milestone Arsenic.
 
-* Cesium [future]
+* **C** esium _[closed]_: Complete the core CoI engine implementation.
+
+* **D** ubnium _[closed]_: Implement AOP support; this milestone included refactoring of the internal design.
+
+* **Europium** [**Current**]: **Elaborate the concept of Conventions on top of the core CoI engine.**
