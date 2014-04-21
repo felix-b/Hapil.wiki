@@ -1,4 +1,14 @@
-Here **Happil** is compared to other similar libraries which I had a chance to use or review:
+Here **Happil** is compared to other similar libraries which I had a chance to use or review.
+
+#### Disclaimer 1
+
+The comparison is based on a future Happil version, which is assumed to include the entire list of tasks currently in the backlog. 
+
+#### Disclaimer 2
+
+I am doing my best to provide as accurate and unbiased comparison as I can. Still, I can make mistakes. If you find an inaccurate conclusion, or a feature in a library which I overlooked, or a flaw in Happil, I would really appreciate you writing me about that in the Mailing List.
+
+#### List of libraries that participate in the comparison:
 
 * [Castle DynamicProxy](#castle-dynamicproxy)
 * [re-motion TypePipe](#re-motion-typepipe)
