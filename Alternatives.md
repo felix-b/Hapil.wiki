@@ -6,7 +6,7 @@ The comparison is based on a future Happil version, which is assumed to include 
 
 #### Disclaimer 2
 
-I am doing my best to provide as accurate and unbiased comparison as I can. Still, I can make mistakes. If you find an inaccurate conclusion, or a feature in a library which I overlooked, or a flaw in Happil, I would really appreciate you writing me about that in the Mailing List.
+I am doing my best to provide as accurate and unbiased comparison as I can. Still, I can make mistakes. If you find an inaccurate conclusion, or a feature in a library which I overlooked, or a flaw in Happil, I would really appreciate you writing me about that in the [Mailing List](https://groups.google.com/forum/?hl=en#!forum/happil-project).
 
 #### List of libraries that participate in the comparison:
 
