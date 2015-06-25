@@ -3,10 +3,10 @@
 Currently at the milestone **G**_old_, the library is well tested and stable. It is available as a [NuGet package](https://www.nuget.org/packages/FelixB.Hapil/0.9.6), and is extensively used by the [NWheels](https://github.com/felix-b/NWheels) framework.
 
 Status of project goals:
-* **Implementation by Convention (support for Prefer Convention over Implementation) - working**
-* **Aspect-Oriented Programming through decoration - working**
-* _Subject-Oriented Programming with mix-ins - pending_
-* _Duck Typing - pending_
+* **WORKING** - Implementation by convention (support for 'Prefer Convention over Implementation')
+* **WORKING** - Aspect-oriented programming through decoration
+* Pending - Subject-oriented programming with mix-ins
+* Pending - duck typing
 
 ## Documentation
 
