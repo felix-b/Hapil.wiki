@@ -15,7 +15,7 @@ Status of project goals:
 ## Roadmap
 
 * Implement **_mix-ins_** and **_duck typing_**
-* Try reusing [Roslyn](https://github.com/dotnet/roslyn) as the back-end, while retaining the front-end fluent API
+* Try reusing [Roslyn](https://github.com/dotnet/roslyn) as the back-end, while retaining current front-end fluent API
 
 ## Contributing
 
