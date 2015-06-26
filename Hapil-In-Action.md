@@ -132,3 +132,79 @@ public class NotifyPropertyChangedDecoratorConvention : DecorationConvention
     }
 }
 ```
+Now that we passed through the implementation part, let's see what happened! If we save the dynamic assembly and then decompile it, we can see that the following class was generated:
+```c#
+[DataContract(Namespace="urn:hapil.examples", Name="Customer")]
+public class ConventionObject_Customer : ICustomer, INotifyPropertyChanged
+{
+    private string m_EmailAddress;
+    private string m_FullName;
+    private int m_Id;
+
+    public ConventionObject_Customer()
+    {
+    }
+    
+    [DataMember]
+    public string EmailAddress
+    {
+        get
+        {
+            return this.m_EmailAddress;
+        }
+        set
+        {
+            string str1 = this.m_EmailAddress;
+            this.m_EmailAddress = value;
+            if ((value != str1) && (this.PropertyChanged != null))
+            {
+                this.PropertyChanged(this, new PropertyChangedEventArgs("EmailAddress"));
+            }
+        }
+    }
+
+    [DataMember]
+    public string FullName
+    {
+        get
+        {
+            return this.m_FullName;
+        }
+        set
+        {
+            string str1 = this.m_FullName;
+            this.m_FullName = value;
+            if ((value != str1) && (this.PropertyChanged != null))
+            {
+                this.PropertyChanged(this, new PropertyChangedEventArgs("FullName"));
+            }
+        }
+    }
+
+    [DataMember]
+    public int Id
+    {
+        get
+        {
+            return this.m_Id;
+        }
+        set
+        {
+            int num1 = this.m_Id;
+            this.m_Id = value;
+            if ((value != num1) && (this.PropertyChanged != null))
+            {
+                this.PropertyChanged(this, new PropertyChangedEventArgs("Id"));
+            }
+        }
+    }
+
+    public event PropertyChangedEventHandler PropertyChanged;
+
+    public static object <FactoryMethod>1()
+    {
+        return new ConventionObject_Customer();
+    }
+}
+```
+Looks like this class satisfies our requirements. Good job, Hapil.
