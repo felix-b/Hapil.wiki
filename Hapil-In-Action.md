@@ -19,7 +19,7 @@ public interface ICustomer
 OK, let's start. We need an instance of `ConventionObjectFactory`, configured with a pipeline of conventions that would satisfy the requirements.
 ```c#
 1: var factory = new ConventionObjectFactory(
-2:    new DynamicModule("DynamicTypes.HapilExamples"),  // create dynamic assembly
+2:    new DynamicModule("DynamicTypes.HapilExamples"), // define dynamic assembly
 3:    new AutomaticPropertiesConvention(),
 4:    new DataContractConvention(dataContractNamespace: "urn:hapil.examples"),
 5:    new NotifyPropertyChangedImplementorConvention(),
