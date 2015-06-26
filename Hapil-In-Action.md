@@ -16,17 +16,18 @@ public interface ICustomer
     string EmailAddress { get; set; }
 }
 ```
-OK, let's start. We need an instance of `ConventionObjectFactory`, configured with a pipeline of conventions that would satisfy the requirements.
-```c#
-1: var factory = new ConventionObjectFactory(
-2:    new DynamicModule("DynamicTypes.HapilExamples"), // define dynamic assembly
-3:    new AutomaticPropertiesConvention(),
-4:    new DataContractConvention(dataContractNamespace: "urn:hapil.examples"),
-5:    new NotifyPropertyChangedImplementorConvention(),
-6:    new NotifyPropertyChangedDecoratorConvention());
-```
-Provided we have all of the above conventions implemented, all we need to do is:
+OK, let's start. We need an instance of `ConventionObjectFactory`, configured with a pipeline of conventions that would satisfy the requirements. Once we have that, all we need to do is:
 ```c#
 var customer = factory.CreateInstanceOf<ICustomer>().UsingDefaultConstructor();
 ```
+And here is how we instantiate the factory and configure it with conventions:
+```c#
+1 var factory = new ConventionObjectFactory(
+2     new DynamicModule("DynamicTypes.HapilExamples"), // define dynamic assembly
+3     new AutomaticPropertiesConvention(),
+4     new DataContractConvention(dataContractNamespace: "urn:hapil.examples"),
+5     new NotifyPropertyChangedImplementorConvention(),
+6     new NotifyPropertyChangedDecoratorConvention());
+```
+I numbered the lines because I'm going to explain what's going on there line by line.
 
