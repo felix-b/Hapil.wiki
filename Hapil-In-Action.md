@@ -1,13 +1,13 @@
-### Example1: Data Transfer Objects
+### Example 1: Data Transfer Objects
 
 Let's say we want to declare our data transfer objects with interfaces, and let Hapil provide the implementations. This makes sense if we want to share DTO interfaces among different tiers of the application, when each tier has different (maybe even contradicting) requirements to DTO implementations.
 
 But let's keep things simple for the purpose of this example. Here are requirements:
 * Implement properties of DTO interface
-* Apply `DataContract` and `DataMember` attributes, including the ability to define custom data contract namespace
-* Implement `INotifyPropertyChanged` interface, and raise the `PropertyChanged` event from property setters, but only if the value has actually changed.
+* Apply **`DataContract`** and **`DataMember`** attributes, including the ability to define custom data contract namespace
+* Implement **`INotifyPropertyChanged`** interface, and raise the **`PropertyChanged`** event from property setters, but only if the value has actually changed.
 
-A DTO interface (or "DTO contract") can look like this:
+A DTO interface (or _"DTO contract"_) can look like this:
 ```c#
 public interface ICustomer
 {
@@ -16,7 +16,7 @@ public interface ICustomer
     string EmailAddress { get; set; }
 }
 ```
-OK, let's start. We need an instance of `ConventionObjectFactory`, configured with a pipeline of conventions that would satisfy the requirements. Once we have that, all we need to do is:
+OK, let's start. We need an instance of **`ConventionObjectFactory`**, configured with a pipeline of conventions that would satisfy the requirements. Once we have that, all we need to do is:
 ```c#
 var customer = factory.CreateInstanceOf<ICustomer>().UsingDefaultConstructor();
 ```
@@ -24,10 +24,32 @@ And here is how we instantiate the factory and configure it with conventions:
 ```c#
 1 var factory = new ConventionObjectFactory(
 2     new DynamicModule("DynamicTypes.HapilExamples"), // define dynamic assembly
-3     new AutomaticPropertiesConvention(),
+3     new AutomaticPropertiesConvention(), // hereon, define conventions pipeline
 4     new DataContractConvention(dataContractNamespace: "urn:hapil.examples"),
 5     new NotifyPropertyChangedImplementorConvention(),
 6     new NotifyPropertyChangedDecoratorConvention());
 ```
-I numbered the lines because I'm going to explain what's going on there line by line.
+I numbered the lines because I'm going to explain line by line what's going on there:
 
+1. We instantiate the factory object. Usually, it will be a singleton in your **`AppDomain`**, as it caches generated types (but not their instances!). **`ConventionObjectFactory`** does not provide a static instance property. Instead, you decide how you manage the instancing - for example, with a DI container.
+1. The **`DynamicModule`** class encapsulates a dynamic assembly, where generated types belong. Here we create a new dynamic assembly, but usually the same instance of **`DynamicModule`** is shared among all the different object factories in an application.
+1. **`AutomaticPropertiesConvention`**, listed below, is responsible for core implementation of the DTO interface. It implements all properties of the interface as automatic - in the same meaning as in C#.
+1. **`DataContractConvention`** is responsible for decorating the class with **`DataContractAttribute`**, and decorating the properties with **`DataMemberAttribute`**.
+1. 
+
+```c#
+public class AutomaticPropertiesConvention : ImplementationConvention
+{
+    public AutomaticPropertiesConvention() : 
+        base(Will.ImplementPrimaryInterface)
+    {
+    }
+    protected override void OnImplementPrimaryInterface(
+        ImplementationClassWriter<TypeTemplate.TInterface> writer)
+    {
+        writer.DefaultConstructor();
+        writer.AllProperties().ImplementAutomatic();
+    }
+}
+
+```
