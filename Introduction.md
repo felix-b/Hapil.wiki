@@ -27,6 +27,7 @@ Hapil can help you:
 * Improve design of your solution by introducing elements of aspect-oriented programming
 * Implement certain architectural decisions, which are not feasible without dynamic type generation
 * Simplify and reduce size of your code base
+* Make your code more expressive and easy to understand
 
 How this can be achieved? There are several ways.
 
