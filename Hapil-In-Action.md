@@ -2,7 +2,7 @@
 
 Let's say we want to declare our data transfer objects with interfaces, and let Hapil provide the implementations. This makes sense if we want to share DTO interfaces among different tiers of the application, when each tier has different (maybe even contradicting) requirements to DTO implementations.
 
-But let's keep things simple for the purpose of this example. Here are requirements:
+But let's keep things simple for the purpose of this example. Here are the requirements:
 * Implement properties of DTO interface
 * Apply **`DataContract`** and **`DataMember`** attributes, including the ability to define custom data contract namespace
 * Implement **`INotifyPropertyChanged`** interface, and raise the **`PropertyChanged`** event from property setters, but only if the value has actually changed.
@@ -34,8 +34,9 @@ I numbered the lines because I'm going to explain line by line what's going on t
 1. We instantiate the factory object. Usually, it will be a singleton in your **`AppDomain`**, as it caches generated types (but not their instances!). **`ConventionObjectFactory`** does not provide a static instance property. Instead, you decide how you manage the instancing - for example, with a DI container.
 1. The **`DynamicModule`** class encapsulates a dynamic assembly, where generated types belong. Here we create a new dynamic assembly, but usually the same instance of **`DynamicModule`** is shared among all the different object factories in an application.
 1. **`AutomaticPropertiesConvention`**, listed below, is responsible for core implementation of the DTO interface. It implements all properties of the interface as automatic - in the same meaning as in C#.
-1. **`DataContractConvention`** is responsible for decorating the class with **`DataContractAttribute`**, and decorating the properties with **`DataMemberAttribute`**.
-1. 
+1. **`DataContractConvention`** is responsible for decorating the class with **`DataContractAttribute`**, and decorating the properties with **`DataMemberAttribute`**. As you can see, it receives data contract namespace in constructor parameter, as required.
+1. Lines 5 and 6 define two conventions, which are two halves of a whole. The reason is that Hapil defines two different kinds of conventions, _implementation_ and _decoration_. **`NotifyPropertyChangedImplementorConvention`**, as its name implies, is of _implementaion_ kind. It makes the DTO class 'inherit' **`INotifyPropertyChanged`** interface, and implements the **`PropertyChanged`** event member.
+1. Decoration conventions are a different beast. They are capable of injecting code into members, and can introduce dependencies into the class being generated. **`NotifyPropertyChangedDecoratorConvention`** injects logic into DTO property setters, according to our requirements.
 
 ```c#
 public class AutomaticPropertiesConvention : ImplementationConvention
