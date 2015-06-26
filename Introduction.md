@@ -11,8 +11,8 @@ A **Convention** is a class, which contains code generation logic. Instead of wr
 To use Hapil, you do:
 
 1. Author (or reuse) conventions, which are classes deriving from a required base
-1. Create a concrete object factory (provided), by configuring it with desired set of conventions
-1. Use the above factory to instantiate generated objects 
+1. Configure an object factory with desired set of conventions
+1. Use above object factory to instantiate generated objects 
 
 The special thing about Hapil is its front-end API, which makes conventions short and expressive. In particular, conventions are:
 * **Easy to read and maintain**: fluent syntax resembles structure of C# program.
