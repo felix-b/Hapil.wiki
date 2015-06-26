@@ -18,10 +18,16 @@ The special thing about Hapil is its front-end API, which makes conventions shor
 * **Easy to read and maintain**: fluent syntax resembles structure of C# program.
 * **Type safe**: generated code is checked for type safety by C# compiler, through the code of convention. If you attempt to generate incorrect code, the convention itself will not compile, in most cases.
 * **Refactor safe**: moving/renaming types and members in your application updates code of convention exactly like the rest of your code, either by Visual Studio or add-ons like ReSharper. Or with no tools involved, the convention will not compile until you fix its code. In any way, you will know before you run.
-* **Template friendly**: usually, convention logic deals with abstractions, or sets of members, or types of members, which are not known at design time. Hapil's front-end API is built in such a way as to provide great help in handling this kind of situations, and make convention code short and simple.
+* **Template friendly**: usually, convention logic deals with abstractions, or sets of members, or types of members, which are not known at design time. Hapil's front-end API is built with template-oriented approach in mind, in order to make convention code short and simple in such situations.
 
 ### Why use Hapil?
 
-Hapil can help you simplify and reduce size of your codebase. How this can be achieved? There are several ways:
+Hapil can help you:
+
+* Improve design of your solution by introducing elements of aspect-oriented programming
+* Implement certain architectural decisions, which are not feasible without dynamic type generation
+* Simplify and reduce size of your code base
+
+How this can be achieved? There are several ways.
 
 * **Prefer Convention Over Implementation**. Whenever you identify a recurring implementation pattern for a certain sort of abstractions, you can write an implementation template, only once. Then let Hapil create compiled implementations on the fly. This relieves you from implementing every new abstraction and maintaining all of the existing implementations, should a change in the pattern be needed.
