@@ -18,12 +18,12 @@ public interface ICustomer
 ```
 OK, let's start. We need an instance of `ConventionObjectFactory`, configured with a pipeline of conventions that would satisfy the requirements.
 ```c#
-var factory = new ConventionObjectFactory(
-    new DynamicModule("DynamicTypes.HapilExamples"),  // create dynamic assembly named DynamicTypes.HapilExamples
-    new AutomaticPropertiesConvention(),
-    new DataContractConvention(dataContractNamespace: "urn:felix-b.hapil.examples"),
-    new NotifyPropertyChangedImplementorConvention(),
-    new NotifyPropertyChangedDecoratorConvention());
+1: var factory = new ConventionObjectFactory(
+2:    new DynamicModule("DynamicTypes.HapilExamples"),  // create dynamic assembly
+3:    new AutomaticPropertiesConvention(),
+4:    new DataContractConvention(dataContractNamespace: "urn:hapil.examples"),
+5:    new NotifyPropertyChangedImplementorConvention(),
+6:    new NotifyPropertyChangedDecoratorConvention());
 ```
 Provided we have all of the above conventions implemented, all we need to do is:
 ```c#
