@@ -22,5 +22,5 @@ The special thing about Hapil is its front-end API, which makes conventions shor
 
 ### Example
 
-[[Hapil In Action]]
+See [[Hapil In Action]]
 
