@@ -103,3 +103,32 @@ public class NotifyPropertyChangedImplementorConvention : ImplementationConventi
     }
 }
 ```
+
+**NotifyPropertyChangedDecoratorConvention**
+```c#
+public class NotifyPropertyChangedDecoratorConvention : DecorationConvention
+{
+    public NotifyPropertyChangedDecoratorConvention()
+        : base(Will.DecorateProperties)
+    {
+    }
+
+    protected override void OnProperty(
+        PropertyMember property, Func<PropertyDecorationBuilder> decorate)
+    {
+        Local<TT.TProperty> oldValue = null;
+
+        decorate().Setter().OnBefore(w => 
+            oldValue = w.Local(
+                initialValue: property.BackingField.AsOperand<TT.TProperty>())
+        )
+        .OnSuccess(w =>
+            w.If(w.Arg1<TT.TProperty>() != oldValue).Then(() =>
+                w.RaiseEvent(
+                    "PropertyChanged", 
+                    w.New<PropertyChangedEventArgs>(w.Const(property.Name)))
+            )
+        );
+    }
+}
+```
