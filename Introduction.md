@@ -17,18 +17,10 @@ To use Hapil, you do:
 The special thing about Hapil is its front-end API, which makes conventions short and expressive. In particular, conventions are:
 * **Easy to read and maintain**: fluent syntax resembles structure of C# program.
 * **Type safe**: generated code is checked for type safety by C# compiler, through the code of convention. If you attempt to generate incorrect code, the convention itself will not compile, in most cases.
-* **Refactor safe**: moving/renaming types and members in your application updates code of convention exactly like the rest of your code, either by Visual Studio or add-ons like ReSharper. Or with no tools involved, the convention will not compile until you fix its code. In any way, you will know before you run.
-* **Template friendly**: usually, convention logic deals with abstractions, or sets of members, or types of members, which are not known at design time. Hapil's front-end API is built with template-oriented approach in mind, in order to make convention code short and simple in such situations.
+* **Refactor safe**: all types and members (except events) are referenced through Linq expressions. This causes code of conventions to be updated by refactoring tools, exactly like the rest of your code. Or with no refactoring tools involved, the convention will not compile until you fix its code. In any way, you will know you're broken  before you run.
+* **Template friendly**: usually, code generation logic in conventions has to deal with abstractions, sets of members, or their types, which are not known at design time. Hapil's front-end API is built with template-oriented approach in mind, in order to make code of conventions as short and simple as possible.
 
-### Why use Hapil?
+### Example
 
-Hapil can help you:
+[[Hapil In Action]]
 
-* Simplify and reduce size of your code base
-* Improve design of your solution by introducing elements of aspect-oriented programming
-* Implement certain architectural decisions, which are not feasible without dynamic type generation
-* Make your code more expressive and self-documenting
-
-How this can be achieved? There are several ways.
-
-* **Prefer Convention Over Implementation**. Whenever you identify a recurring implementation pattern for a certain sort of abstractions, you can capture such an implementation as a convention, only once. Then let Hapil create compiled implementations on the fly. This relieves you from implementing every new abstraction and maintaining all of the existing implementations, should a change in the pattern be needed.
