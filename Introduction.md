@@ -24,10 +24,10 @@ The special thing about Hapil is its front-end API, which makes conventions shor
 
 Hapil can help you:
 
+* Simplify and reduce size of your code base
 * Improve design of your solution by introducing elements of aspect-oriented programming
 * Implement certain architectural decisions, which are not feasible without dynamic type generation
-* Simplify and reduce size of your code base
-* Make your code more expressive and easy to understand
+* Make your code more expressive and self-documenting
 
 How this can be achieved? There are several ways.
 
