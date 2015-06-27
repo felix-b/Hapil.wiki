@@ -127,7 +127,7 @@ public class NotifyPropertyChangedDecoratorConvention : DecorationConvention
         .OnSuccess(w =>
             w.If(w.Arg1<TT.TProperty>() != oldValue).Then(() =>
                 w.RaiseEvent(
-                    "PropertyChanged", 
+                    "PropertyChanged", // should use nameof(...) in C# 6.0
                     w.New<PropertyChangedEventArgs>(w.Const(property.Name)))
             )
         );
