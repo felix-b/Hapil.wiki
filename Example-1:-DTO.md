@@ -106,6 +106,8 @@ public class NotifyPropertyChangedImplementorConvention : ImplementationConventi
 
 **NotifyPropertyChangedDecoratorConvention**
 ```c#
+using TT = Hapil.TypeTemplate;
+// . . . 
 public class NotifyPropertyChangedDecoratorConvention : DecorationConvention
 {
     public NotifyPropertyChangedDecoratorConvention()
