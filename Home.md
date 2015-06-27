@@ -1,6 +1,6 @@
 ## Project status
 
-Currently at the milestone **G**_old_, the library is well tested and stable, though not fully implemented. It is available as a [NuGet package](https://www.nuget.org/packages/FelixB.Hapil/0.9.6), and is extensively used by the [NWheels](https://github.com/felix-b/NWheels) framework.
+Currently at the milestone **G**_old_, the library is well tested and stable, though some of the planned features are not yet implemented. It is available as a [NuGet package](https://www.nuget.org/packages/FelixB.Hapil/0.9.6), and is extensively used by the [NWheels](https://github.com/felix-b/NWheels) framework.
 
 Status of project goals:
 * **DONE** - Implementation by pipeline of conventions
